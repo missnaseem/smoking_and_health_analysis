@@ -1,4 +1,4 @@
-# Smoking and Health Analysis
+[SMOKING HEALTH ANALYSIS.pdf](https://github.com/user-attachments/files/36935315/SMOKING.HEALTH.ANALYSIS.pdf)[Smoking_Health_Analysis_Data.csv](https://github.com/user-attachments/files/36935089/Smoking_Health_Analysis_Data.csv)[Smoking_Health_Analysis_Data.csv](https://github.com/user-attachments/files/36935076/Smoking_Health_Analysis_Data.csv)# Smoking and Health Analysis
 **Student Name**  SABOORA NASEEM  |  **Tool Used**  POWER BI
 ## PROJECT OVERVIEW
 
@@ -396,17 +396,16 @@ Five new categorical columns were created to classify potential outliers across 
 ## KPI DEFINATIONS
 ## DAX MEASURES
 ## DASHBOARD OVERVIEW
-- ORIGINAL DATASET :
-- DASHBOARD .PBIX FILE :
-- DASHBOARD PDF FILE :
+- ORIGINAL DATASET : [Smoking_Health_Analysis_Data.zip](https://github.com/user-attachments/files/36935130/Smoking_Health_Analysis_Data.zip)
+- DASHBOARD PDF FILE :[SMOKING HEALTH ANALYSIS.pdf](https://github.com/user-attachments/files/36935333/SMOKING.HEALTH.ANALYSIS.pdf)
 - DASHBOARD SCREENSHOTS :
-- OBJECTIVES:
-- OBJ 1 :
-- OBJ 2 :
-- OBJ 3 :
-- OBJ 4 :
+1. <img width="755" height="433" alt="HOME" src="https://github.com/user-attachments/assets/15e8377f-a08a-4b5b-8130-9699f7a43fe9" />
+2. <img width="751" height="429" alt="HEALTH KPI&#39;S" src="https://github.com/user-attachments/assets/4d45f3e9-8ac9-4229-b2c7-9ea2b74cec8b" />
+3.<img width="744" height="422" alt="Patients&#39;s BP and Age" src="https://github.com/user-attachments/assets/cc0d0276-22fc-462c-b8fe-5b6c7c1d4f95" />
+4.<img width="746" height="419" alt="Smoking and Health patterns" src="https://github.com/user-attachments/assets/99c25590-9e3e-48e6-85b9-fa487b06596a" />
+5.<img width="743" height="434" alt="Demographics" src="https://github.com/user-attachments/assets/5a8bc69a-7712-45de-8845-b1f096067ecb" />
 ## KEY FINDINGS
-## BUSINESS RECOMMENDATIONS
-## EXPECTED BUSINESS IMPACT
+## HEALTH RECOMMENDATIONS
+## EXPECTED IMPACT
 ## HOW TO USE DASHBOARD
 ## PROJECT LIMITATIONS
