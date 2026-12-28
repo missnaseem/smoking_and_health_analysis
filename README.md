@@ -422,7 +422,314 @@ Five new categorical columns were created to classify potential outliers across 
 4.<img width="746" height="419" alt="Smoking and Health patterns" src="https://github.com/user-attachments/assets/99c25590-9e3e-48e6-85b9-fa487b06596a" />
 5.<img width="743" height="434" alt="Demographics" src="https://github.com/user-attachments/assets/5a8bc69a-7712-45de-8845-b1f096067ecb" />
 ## KEY FINDINGS
+# Key Findings
+
+The Smoking & Health Analytics Dashboard revealed the following insights from the analysis of 10,000 patient records.
+
+## 1. Smoking Status Distribution
+
+- Never Smoked: 4,263 patients (42.63%).
+- Current Smoker: 3,015 patients (30.15%).
+- Former Smoker: 2,722 patients (27.22%).
+
+Never smokers represented the largest group, while current smokers accounted for approximately 30% of the patient population.
+
+## 2. Daily Cigarette Consumption
+
+- Current smokers consumed an average of approximately 17.1 cigarettes per day.
+- Former smokers and never smokers had an average recorded daily consumption of zero.
+- The comparison highlights differences in daily cigarette consumption across smoking-status groups.
+
+## 3. Diagnosed Organ Distribution
+
+The distribution of patients across diagnosed-organ categories was:
+
+| Diagnosed Organ | Patients |
+|---|---:|
+| Lungs | 2,792 |
+| No Recorded Organ | 2,773 |
+| Heart | 2,197 |
+| Liver | 1,231 |
+| Kidneys | 1,007 |
+
+**Key observation:** Lungs represented the largest recorded-organ category, accounting for 2,792 patients (27.92%). A further 2,773 records (27.73%) had no recorded organ.
+
+## 4. Health Condition Distribution
+
+The dashboard identified the following distribution of recorded health conditions:
+
+| Health Condition | Patients |
+|---|---:|
+| No Diagnosed Condition | 4,228 |
+| COPD | 707 |
+| Reduced Lung Function | 689 |
+| Asthma | 550 |
+| Coronary Artery Disease | 530 |
+| Hypertension | 494 |
+| High Cholesterol | 476 |
+| Fatty Liver | 409 |
+| Arrhythmia | 403 |
+| Heart Failure | 285 |
+| Type 2 Diabetes | 267 |
+| Reduced Kidney Function | 252 |
+| Liver Inflammation | 234 |
+| Chronic Kidney Disease | 199 |
+| Kidney Stones | 141 |
+| Reduced Liver Function | 126 |
+
+**Key observations:**
+- No Diagnosed Condition was the largest category, with 4,228 records.
+- COPD was the most frequent recorded health condition, with 707 patients.
+- Reduced Lung Function was recorded for 689 patients.
+- Asthma accounted for 550 patients.
+- Coronary Artery Disease and Hypertension accounted for 530 and 494 patients, respectively.
+
+## 5. Age and Blood Pressure Analysis
+
+- Patients were segmented into four age groups: 18–29, 30–44, 45–59, and 60+.
+- Blood pressure readings were classified into analytical risk categories.
+- The dashboard enables comparisons of BP risk distributions across age groups and gender.
+
+## 6. Cholesterol and Blood Pressure
+
+- Average cholesterol levels across BP risk categories were relatively close, approximately ranging from 191 to 198 mg/dL.
+- No substantial difference in average cholesterol was apparent from this comparison alone.
+- Further investigation would be needed to understand the relationship between cholesterol and blood pressure.
+
+## 7. Smoking Exposure Analysis
+
+- Patients were grouped according to smoking duration: No Exposure, 1–5 Years, 6–15 Years, 16–25 Years, and 26+ Years.
+- The dashboard allows exploration of health-condition distributions across these exposure-duration groups.
+- Current smokers were also examined across different age groups.
+
+## Scope & Disclaimer
+
+These findings are descriptive and exploratory. They do not establish medical diagnoses, demonstrate causal relationships, or prove that smoking causes specific health conditions.
+
+The analysis provides a consolidated view of smoking habits, patient demographics, diagnosed-organ distribution, recorded health conditions, blood pressure classifications, and cholesterol levels.
+
+The findings demonstrate how Power BI can transform patient-level data into interactive visual insights, helping management explore population patterns and identify areas requiring further investigation.
+
 ## HEALTH RECOMMENDATIONS
-## EXPECTED IMPACT
+
+The following priorities are derived from the observed patterns in the 10,000-patient dataset. They are intended to help management identify areas for further review, patient awareness, and healthcare monitoring.
+
+## Priority 1: Respiratory Health Awareness & Monitoring
+
+**Finding:**
+- COPD: 707 patients
+- Reduced Lung Function: 689 patients
+- Asthma: 550 patients
+- Lungs recorded as diagnosed organ: 2,792 patients
+
+**Recommended actions:**
+- Prioritize respiratory-health awareness and appropriate follow-up initiatives.
+- Consider targeted smoking-cessation support for current smokers.
+- Encourage clinical assessment for patients with recorded respiratory conditions.
+- Monitor respiratory-condition distributions in future reporting periods.
+
+**Management priority:** High — respiratory conditions represent a substantial part of the recorded health-condition data.
+
+## Priority 2: Smoking Cessation Initiatives
+
+**Finding:**
+- Current smokers: 3,015 (30.15%).
+- Average cigarette consumption among current smokers: approximately 17.1 cigarettes per day.
+- Former smokers: 2,722 (27.22%).
+
+**Recommended actions:**
+- Introduce structured smoking-cessation awareness campaigns.
+- Provide access to qualified cessation counseling and support services.
+- Encourage follow-up monitoring of smoking status.
+- Evaluate participation and progress in cessation initiatives over time.
+
+**Management priority:** High — active smoking is present in approximately three out of every ten patient records.
+
+## Priority 3: Cardiovascular Health Monitoring
+
+**Finding:**
+- Coronary Artery Disease: 530 patients
+- Hypertension: 494 patients
+- Arrhythmia: 403 patients
+- Heart Failure: 285 patients
+- Heart recorded as diagnosed organ: 2,197 patients
+
+**Recommended actions:**
+- Strengthen awareness of cardiovascular health indicators.
+- Encourage appropriate blood pressure monitoring.
+- Support timely clinical follow-up for patients with recorded cardiovascular conditions.
+- Review cardiovascular-condition distributions across age groups and gender.
+
+**Management priority:** High — cardiovascular conditions form an important area for patient-health monitoring.
+
+## Priority 4: Organ-Specific Health Follow-up
+
+**Finding:**
+- Lungs: 2,792
+- Heart: 2,197
+- Liver: 1,231
+- Kidneys: 1,007
+
+**Recommended actions:**
+- Review patient records by diagnosed-organ category.
+- Identify areas requiring additional clinical review or patient education.
+- Encourage appropriate follow-up for recorded kidney and liver conditions.
+- Maintain separate reporting for organ records and diagnosed health conditions.
+
+**Management priority:** High — organ-wise reporting helps management identify where recorded health concerns are concentrated.
+
+## Priority 5: Improve Patient Record Completeness
+
+**Finding:**
+- No Recorded Organ: 2,773 records (27.73%).
+- No Diagnosed Condition: 4,228 records (42.28%).
+- 39 records have a recorded organ but no diagnosed health condition.
+- The supplied health-condition counts total 9,990, leaving 10 records to reconcile against the 10,000-patient dataset.
+
+**Recommended actions:**
+- Review records with no recorded organ or diagnosed condition.
+- Distinguish missing information from an explicitly recorded absence of diagnosis.
+- Investigate the 10-record difference in the health-condition distribution.
+- Establish consistent data-entry and validation procedures.
+
+**Management priority:** High — better data completeness and consistency improve the reliability of future reporting.
+
+## Priority 6: Blood Pressure & Cholesterol Monitoring
+
+**Finding:**
+- Average cholesterol values across BP risk categories were approximately 191–198 mg/dL.
+- The dashboard enables BP comparisons across age groups and gender.
+
+**Recommended actions:**
+- Continue monitoring blood pressure and cholesterol as separate health indicators.
+- Review individual results and relevant clinical context rather than relying only on category averages.
+- Examine BP distributions across demographic groups.
+- Encourage appropriate clinical evaluation of abnormal readings.
+
+**Management priority:** Medium — the dashboard supports further investigation, but the relatively close average cholesterol values do not establish a meaningful difference between BP categories.
+
+## Priority 7: Age-Based Preventive Health Initiatives
+
+**Finding:**
+- Patients are classified into four age groups: 18–29, 30–44, 45–59, and 60+.
+- Current smokers are compared across age groups.
+- BP risk categories are also analyzed by age and gender.
+
+**Recommended actions:**
+- Use age-group comparisons to identify populations that may benefit from targeted health-awareness initiatives.
+- Review smoking patterns across age categories.
+- Plan appropriate preventive-health communication for different patient groups.
+- Evaluate changes in demographic distributions over time when additional data becomes available.
+
+**Management priority:** Medium — demographic segmentation can help guide targeted awareness and monitoring.
+
+## Management Action Plan
+
+| Priority | Focus area | Proposed management action |
+|---|---|---|
+| High | Respiratory health | Strengthen respiratory awareness and follow-up |
+| High | Smoking cessation | Develop targeted cessation initiatives |
+| High | Cardiovascular health | Improve BP and cardiovascular monitoring |
+| High | Organ-specific health | Review recorded organ-related conditions |
+| High | Data quality | Validate incomplete and inconsistent records |
+| Medium | BP and cholesterol | Continue indicator-based monitoring |
+| Medium | Age-based analysis | Develop targeted awareness initiatives |
+
+## Expected Management Benefits
+
+Implementing these recommendations may help management:
+
+- Identify patient groups requiring further attention.
+- Improve smoking-cessation awareness and support.
+- Strengthen monitoring of respiratory and cardiovascular health.
+- Improve patient-record completeness and reporting reliability.
+- Use demographic and health-indicator insights to guide future healthcare initiatives.
+
+## Important Disclaimer
+
+These priorities are based on descriptive patterns in the available dataset. Patient counts do not independently establish disease severity, clinical urgency, or causal relationships. The recommendations support exploratory analysis and management planning; clinical decisions must be made by qualified healthcare professionals.
+
 ## HOW TO USE DASHBOARD
+
+The Smoking & Health Analytics Dashboard is an interactive Power BI reporting solution designed to help users explore patient demographics, smoking habits, recorded health conditions, and key health indicators.
+
+## 1. Home Page – Overall Patient Overview
+
+Start with the Home page to understand the overall patient population.
+
+The page displays four key performance indicators:
+- Total Patients
+- Number of Current Smokers
+- Patients with Recorded Health Conditions
+- Patients with Recorded Organ Categories
+
+Use the navigation buttons to move to the different analytical pages.
+
+## 2. Patient Health – Age and Blood Pressure Analysis
+
+This page helps users explore patient distribution across age groups and blood pressure risk categories.
+
+Available visuals:
+- Total Patients by Age Group
+- Total Patients by Age Group and BP Risk Category
+- Total Patients by BP Risk Category
+- Total Patients by Gender and BP Risk Category
+
+Users can compare blood pressure classifications across age groups and gender to explore demographic patterns.
+
+## 3. Smoking Patterns and Health Indicators
+
+This page focuses on smoking behavior and recorded health indicators.
+
+Available visuals:
+- Average Cigarettes Per Day by Smoking Status
+- Total Patients by Smoking Status
+- Organ-wise Health Condition Distribution
+- Average Cholesterol by BP Risk Category
+
+Users can compare smoking-status groups, examine recorded health conditions across organs, and explore average cholesterol levels across BP risk categories.
+
+## 4. Demographics and Health Patterns
+
+This page explores current smoking patterns across age groups and health-condition distributions across smoking exposure levels.
+
+Available visuals:
+- Current Smokers Percentage by Age Group
+- Total Patients by Smoking Exposure Level and Health Condition
+
+Users can examine how smoking-duration categories and demographic groups are represented in the dataset.
+
+## 5. Using the Filter Panel
+
+The filter panel is available on the analytical pages.
+
+Depending on the page, users can filter the report using:
+- Health Condition
+- Age Group
+- BP Risk Category
+- Gender
+- Smoking Status
+
+To use a filter:
+
+1. Select a category or value from the filter panel.
+2. The connected visuals update according to the selected filter.
+3. Select additional values to explore different patient segments.
+4. Use the Select All option to restore all available categories within a slicer.
+
+Multiple filters can be applied together to explore specific combinations.
+
+## 6. Navigating Between Pages
+
+- Use the navigation buttons on the Home page to open an analytical page.
+- Use the Home button on each analytical page to return to the Home page.
+- Explore different pages to understand the patient population from multiple analytical perspectives.
+
+## 7. Interpreting the Results
+
+- KPI cards provide a quick overview of important patient metrics.
+- Charts help compare patient distributions and health indicators.
+- Filters allow users to investigate specific demographic and health-condition segments.
+- All displayed results should be interpreted within the context of the selected filters.
+
 ## PROJECT LIMITATIONS
