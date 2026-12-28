@@ -1,4 +1,4 @@
-[SMOKING HEALTH ANALYSIS.pdf](https://github.com/user-attachments/files/36935315/SMOKING.HEALTH.ANALYSIS.pdf)[Smoking_Health_Analysis_Data.csv](https://github.com/user-attachments/files/36935089/Smoking_Health_Analysis_Data.csv)[Smoking_Health_Analysis_Data.csv](https://github.com/user-attachments/files/36935076/Smoking_Health_Analysis_Data.csv)# Smoking and Health Analysis
+# SMOKING AND HEALTH ANALYSIS
 **Student Name**  SABOORA NASEEM  |  **Tool Used**  POWER BI
 ## PROJECT OVERVIEW
 
