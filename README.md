@@ -421,8 +421,10 @@ Five new categorical columns were created to classify potential outliers across 
 3.<img width="744" height="422" alt="Patients&#39;s BP and Age" src="https://github.com/user-attachments/assets/cc0d0276-22fc-462c-b8fe-5b6c7c1d4f95" />
 4.<img width="746" height="419" alt="Smoking and Health patterns" src="https://github.com/user-attachments/assets/99c25590-9e3e-48e6-85b9-fa487b06596a" />
 5.<img width="743" height="434" alt="Demographics" src="https://github.com/user-attachments/assets/5a8bc69a-7712-45de-8845-b1f096067ecb" />
+
+
 ## KEY FINDINGS
-# Key Findings
+
 
 The Smoking & Health Analytics Dashboard revealed the following insights from the analysis of 10,000 patient records.
 
@@ -733,3 +735,13 @@ Multiple filters can be applied together to explore specific combinations.
 - All displayed results should be interpreted within the context of the selected filters.
 
 ## PROJECT LIMITATIONS
+
+- **Dataset Scope:** Analysis is limited to 10,000 patient records and may not represent the wider population.
+- **Data Completeness:** Some records contain "No Recorded Organ" or "No Diagnosed Condition" categories.
+- **Limited Clinical Context:** Complete medical history, medication details, and other clinical factors are not available.
+- **Simplified Classifications:** BP risk categories and smoking exposure groups are analytical classifications, not clinical standards.
+- **No Causal Analysis:** The dashboard identifies patterns but does not establish that smoking causes specific health conditions.
+- **No Predictive Capability:** The project focuses on descriptive analysis and does not predict diseases or recommend treatments.
+- **Time-Based Limitations:** The analysis does not establish individual patient health progression over time.
+
+**Note:** This dashboard is intended for educational and exploratory analysis, not medical diagnosis or clinical decision-making.
