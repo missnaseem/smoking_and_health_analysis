@@ -35,39 +35,6 @@ The dataset contains **10,000 patient records and 15 columns**, covering patient
 | Gender | Male, Female, Other |
 | Smoking Categories | Current Smoker, Former Smoker, Never Smoked |
 
-### Key Data Attributes
-
-**1. Demographic Information**
-- Age
-- Gender
-- Region
-- Date
-
-**2. Smoking Behaviour**
-- Smoking Status
-- Cigarettes Consumed Per Day
-- Years of Smoking
-
-**3. Health Indicators**
-- BMI
-- Total Cholesterol
-- Systolic Blood Pressure
-- Diastolic Blood Pressure
-- Resting Heart Rate
-
-**4. Health Condition Information**
-- Diagnosed Organ Category
-- Recorded Health Condition
-
-### Smoking Status Distribution
-
-| Smoking Status | Patient Count |
-|---|---:|
-| Never Smoked | 4,263 |
-| Current Smoker | 3,015 |
-| Former Smoker | 2,722 |
-| **Total** | **10,000** |
-
 
 ## DATA PREPARATION
 
@@ -409,15 +376,7 @@ After calculating IQR boundaries, five custom columns were created in Power Quer
 
 Five new categorical columns were created to classify potential outliers across the selected health indicators. These classifications support further investigation, comparison, and visualization without deleting the original measurements.
 
-
 ## KPI DEFINATIONS
-
-# SMOKING & HEALTH ANALYTICS DASHBOARD
-## KPI Definitions
-
-**Platform:** Microsoft Power BI  
-**Dataset:** Smoking Health Analysis  
-**Total Records:** 10,000
 
 ### 1. Total Patients
 **Definition:** Total number of unique patients included in the dataset.
@@ -464,8 +423,6 @@ Five new categorical columns were created to classify potential outliers across 
 
 **Business Purpose:** Identifies patients without a recorded diagnosed condition.
 
----
-
 ## Supporting Analytical Metrics
 
 ### 10. Average Cigarettes Per Day
@@ -482,8 +439,6 @@ Five new categorical columns were created to classify potential outliers across 
 **Definition:** Number of unique patients within the current visual or filter context.
 
 **Business Purpose:** Supports patient distribution analysis across demographic, health and smoking categories.
-
----
 
 ## Classification Dimensions
 
@@ -505,8 +460,6 @@ Patients are classified into:
 - Stage 2 Hypertension
 
 **Purpose:** Supports analysis of patient BP patterns.
-
-*Note: These are simplified analytical categories, not clinical diagnoses.*
 
 ### 15. Smoking Exposure Level
 Patients are classified by smoking duration:
@@ -734,7 +687,6 @@ SWITCH(
 
 ## KEY FINDINGS
 
-
 The Smoking & Health Analytics Dashboard revealed the following insights from the analysis of 10,000 patient records.
 
 ## 1. Smoking Status Distribution
@@ -934,17 +886,6 @@ The following priorities are derived from the observed patterns in the 10,000-pa
 
 **Management priority:** Medium — demographic segmentation can help guide targeted awareness and monitoring.
 
-## Management Action Plan
-
-| Priority | Focus area | Proposed management action |
-|---|---|---|
-| High | Respiratory health | Strengthen respiratory awareness and follow-up |
-| High | Smoking cessation | Develop targeted cessation initiatives |
-| High | Cardiovascular health | Improve BP and cardiovascular monitoring |
-| High | Organ-specific health | Review recorded organ-related conditions |
-| High | Data quality | Validate incomplete and inconsistent records |
-| Medium | BP and cholesterol | Continue indicator-based monitoring |
-| Medium | Age-based analysis | Develop targeted awareness initiatives |
 
 ## Expected Management Benefits
 
@@ -956,9 +897,6 @@ Implementing these recommendations may help management:
 - Improve patient-record completeness and reporting reliability.
 - Use demographic and health-indicator insights to guide future healthcare initiatives.
 
-## Important Disclaimer
-
-These priorities are based on descriptive patterns in the available dataset. Patient counts do not independently establish disease severity, clinical urgency, or causal relationships. The recommendations support exploratory analysis and management planning; clinical decisions must be made by qualified healthcare professionals.
 
 ## HOW TO USE DASHBOARD
 
