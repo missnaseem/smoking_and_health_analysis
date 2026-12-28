@@ -1,6 +1,23 @@
 # SMOKING AND HEALTH ANALYSIS
 **Student Name**  SABOORA NASEEM  |  **Tool Used**  POWER BI
 ## PROJECT OVERVIEW
+This project focuses on developing an interactive Smoking & Health Analytics Dashboard using Power BI and patient-level data.
+
+The dashboard is designed around a business scenario in which Ricky, a Health Data Analyst at Sapphire IQ, is responsible for preparing a Smoking and Health Analysis Report for the management team.
+
+The objective is to transform patient-level data into meaningful insights about smoking habits, health conditions, blood pressure, cholesterol levels, and demographic patterns.
+
+Who Is This Dashboard For?
+
+The primary audience is the Sapphire IQ Management Team, particularly stakeholders responsible for reviewing patient health trends and making data-informed decisions.
+
+It can also support:
+
+Health Data Analysts in exploring patient records and identifying patterns.
+
+Healthcare researchers in conducting exploratory analysis of health indicators.
+
+Management and reporting teams in monitoring patient-level KPIs and reviewing demographic distributions.
 
 ## DATASET
 
