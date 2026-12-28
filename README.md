@@ -411,7 +411,316 @@ Five new categorical columns were created to classify potential outliers across 
 
 
 ## KPI DEFINATIONS
+
+# SMOKING & HEALTH ANALYTICS DASHBOARD
+## KPI Definitions
+
+**Platform:** Microsoft Power BI  
+**Dataset:** Smoking Health Analysis  
+**Total Records:** 10,000
+
+### 1. Total Patients
+**Definition:** Total number of unique patients included in the dataset.
+
+**Business Purpose:** Establishes the overall patient population used for dashboard analysis.
+
+### 2. Current Smokers
+**Definition:** Number of unique patients classified as Current Smoker.
+
+**Business Purpose:** Identifies the number of patients who currently smoke.
+
+### 3. Patients with Recorded Organ
+**Definition:** Number of unique patients with an organ category other than "No Recorded Organ".
+
+**Business Purpose:** Measures how many patients have an organ recorded in their health information.
+
+### 4. Patients with Recorded Health Condition
+**Definition:** Number of unique patients with a health condition other than "No Diagnosed Condition".
+
+**Business Purpose:** Identifies patients with a recorded health condition.
+
+### 5. Current Smokers %
+**Definition:** Percentage of the total patient population classified as current smokers.
+
+**Business Purpose:** Measures the proportion of active smokers within the patient population.
+
+### 6. Recorded Organ %
+**Definition:** Percentage of total patients with a recorded organ category.
+
+**Business Purpose:** Shows the proportion of patients with an organ recorded.
+
+### 7. Recorded Health Condition %
+**Definition:** Percentage of total patients with a recorded health condition.
+
+**Business Purpose:** Measures the proportion of patients with a recorded health condition.
+
+### 8. Patients Without Recorded Organ
+**Definition:** Number of patients classified under "No Recorded Organ".
+
+**Business Purpose:** Identifies patients without a recorded organ entry.
+
+### 9. Patients Without Diagnosed Condition
+**Definition:** Number of patients classified under "No Diagnosed Condition".
+
+**Business Purpose:** Identifies patients without a recorded diagnosed condition.
+
+---
+
+## Supporting Analytical Metrics
+
+### 10. Average Cigarettes Per Day
+**Definition:** Average daily cigarette consumption across the selected patient group.
+
+**Business Purpose:** Enables comparison of cigarette consumption across smoking-status categories.
+
+### 11. Average Cholesterol
+**Definition:** Average total cholesterol level among patients in the selected category.
+
+**Business Purpose:** Supports comparison of cholesterol levels across BP risk categories.
+
+### 12. Patients Count
+**Definition:** Number of unique patients within the current visual or filter context.
+
+**Business Purpose:** Supports patient distribution analysis across demographic, health and smoking categories.
+
+---
+
+## Classification Dimensions
+
+### 13. Age Group
+Patients are classified into four age groups:
+- 18–29
+- 30–44
+- 45–59
+- 60+
+
+**Purpose:** Supports age-based demographic and BP analysis.
+
+### 14. BP Risk Category
+Patients are classified into:
+- Low BP
+- Normal
+- Elevated
+- Stage 1 Hypertension
+- Stage 2 Hypertension
+
+**Purpose:** Supports analysis of patient BP patterns.
+
+*Note: These are simplified analytical categories, not clinical diagnoses.*
+
+### 15. Smoking Exposure Level
+Patients are classified by smoking duration:
+- No Exposure
+- 1–5 Years
+- 6–15 Years
+- 16–25 Years
+- 26+ Years
+
+**Purpose:** Supports analysis of health-condition distribution across smoking-duration groups.
+
 ## DAX MEASURES
+
+### 1. Total Patients
+
+```
+Total Patients =
+DISTINCTCOUNT(
+    '01_smoking_health_analysis'[Patient_ID]
+)
+```
+
+### 2. Current Smokers
+
+```
+Current Smokers =
+CALCULATE(
+    DISTINCTCOUNT('01_smoking_health_analysis'[Patient_ID]),
+    '01_smoking_health_analysis'[Smoking_Status] = "Current Smoker"
+)
+```
+
+### 3. Patients with Recorded Organ
+
+```
+Patients with Recorded Organ =
+CALCULATE(
+    DISTINCTCOUNT('01_smoking_health_analysis'[Patient_ID]),
+    '01_smoking_health_analysis'[Diagnosed_Organ] <> "No Recorded Organ"
+)
+```
+
+### 4. Patients with Recorded Health Condition
+
+```
+Patients with Recorded Health Condition =
+CALCULATE(
+    DISTINCTCOUNT('01_smoking_health_analysis'[Patient_ID]),
+    '01_smoking_health_analysis'[Health_Condition] <> "No Diagnosed Condition"
+)
+```
+
+## B. Additional KPI Measures
+
+### 5. NO.OF Current Smokers
+
+```
+NO.OF Current Smokers =
+[Current Smokers]
+```
+
+*Formula above is an equivalent alias; verify the original expression in Power BI.*
+
+### 6. NO.OF Patients with Recorded Health Condition
+
+```
+NO.OF Patients with Recorded Health Condition =
+[Patients with Recorded Health Condition]
+```
+
+*Formula above is an equivalent alias; verify the original expression in Power BI.*
+
+### 7. NO.OF Patients with Recorded Organ Category
+
+```
+NO.OF Patients with Recorded Organ Category =
+[Patients with Recorded Organ]
+```
+
+*Formula above is an equivalent alias; verify the original expression in Power BI.*
+
+### 8. Current Smokers %
+
+```
+Current Smokers % =
+DIVIDE(
+    [Current Smokers],
+    [Total Patients],
+    0
+)
+```
+
+### 9. Recorded Organ %
+
+```
+Recorded Organ % =
+DIVIDE(
+    [Patients with Recorded Organ],
+    [Total Patients],
+    0
+)
+```
+
+### 10. Recorded Health Condition %
+
+```
+Recorded Health Condition % =
+DIVIDE(
+    [Patients with Recorded Health Condition],
+    [Total Patients],
+    0
+)
+```
+
+### 11. Patients Without Recorded Organ
+
+```
+Patients Without Recorded Organ =
+CALCULATE(
+    DISTINCTCOUNT('01_smoking_health_analysis'[Patient_ID]),
+    '01_smoking_health_analysis'[Diagnosed_Organ] = "No Recorded Organ"
+)
+```
+
+### 12. Patients Without Diagnosed Condition
+
+```
+Patients Without Diagnosed Condition =
+CALCULATE(
+    DISTINCTCOUNT('01_smoking_health_analysis'[Patient_ID]),
+    '01_smoking_health_analysis'[Health_Condition] = "No Diagnosed Condition"
+)
+```
+
+### 13. Patients Count
+
+```
+Patients Count =
+DISTINCTCOUNT(
+    '01_smoking_health_analysis'[Patient_ID]
+)
+```
+
+### 14. Average Cigarettes Per Day
+
+```
+Average Cigarettes Per Day =
+AVERAGE(
+    '01_smoking_health_analysis'[Cigarettes_Per_Day]
+) + 0
+```
+
+### 15. Average Cholesterol
+
+```
+Average Cholesterol =
+AVERAGE(
+    '01_smoking_health_analysis'[Total_Cholesterol_mg_dL]
+)
+```
+
+# C. CALCULATED COLUMNS
+
+## 1. Age Group
+
+```
+Age Group =
+SWITCH(
+    TRUE(),
+    '01_smoking_health_analysis'[Age] <= 29, "18–29",
+    '01_smoking_health_analysis'[Age] <= 44, "30–44",
+    '01_smoking_health_analysis'[Age] <= 59, "45–59",
+    '01_smoking_health_analysis'[Age] >= 60, "60+",
+    "Unknown"
+)
+```
+
+## 2. BP Risk Category
+
+```
+BP Risk Category =
+VAR SBP =
+    '01_smoking_health_analysis'[Systolic_BP_mmHg]
+
+VAR DBP =
+    '01_smoking_health_analysis'[Diastolic_BP_mmHg]
+
+RETURN
+SWITCH(
+    TRUE(),
+    SBP < 90 || DBP < 60, "Low BP",
+    SBP >= 140 || DBP >= 90, "Stage 2 Hypertension",
+    SBP >= 130 || DBP >= 80, "Stage 1 Hypertension",
+    SBP >= 120 && DBP < 80, "Elevated",
+    "Normal"
+)
+```
+
+## 3. Smoking Exposure Level
+
+```
+Smoking Exposure Level =
+SWITCH(
+    TRUE(),
+    '01_smoking_health_analysis'[Years_Smoking] = 0, "No Exposure",
+    '01_smoking_health_analysis'[Years_Smoking] <= 5, "1–5 Years",
+    '01_smoking_health_analysis'[Years_Smoking] <= 15, "6–15 Years",
+    '01_smoking_health_analysis'[Years_Smoking] <= 25, "16–25 Years",
+    '01_smoking_health_analysis'[Years_Smoking] > 25, "26+ Years",
+    "Unknown"
+)
+```
+
+
 ## DASHBOARD OVERVIEW
 - ORIGINAL DATASET : [Smoking_Health_Analysis_Data.zip](https://github.com/user-attachments/files/36935130/Smoking_Health_Analysis_Data.zip)
 - DASHBOARD PDF FILE :[SMOKING HEALTH ANALYSIS.pdf](https://github.com/user-attachments/files/36935333/SMOKING.HEALTH.ANALYSIS.pdf)
