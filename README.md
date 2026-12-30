@@ -80,6 +80,20 @@ The original numerical values were retained rather than automatically removing p
 - Applied the transformations using Close & Apply.
 - Successfully loaded all 10,000 records into Power BI for further analysis using DAX and interactive visualizations.
 
+### 7.Breifs asked for :
+1. Calculate the total number of patients.
+2. Calculate the total number of current smokers.
+3. Calculate the total number of patients with a recorded organ category.
+4. Calculate the total number of patients with a recorded health condition
+5. Age Group: Create age categories to group patients into different age ranges, such as 18–29, 30–44, 45–59, and 60+.
+6. BP Risk Category: Create categories based on systolic and diastolic blood pressure readings, such as Lower Range, Elevated, and High.
+7. Analyze average cigarettes consumed per day by smoking status.
+8. Analyze organ-wise health condition distribution.
+9. Analyze smoking status distribution among patients.
+10. Compare average cholesterol levels across blood pressure risk categories
+11. Analyze the number of current smokers across different age groups.
+12. Analyze the distribution of recorded health conditions across different levels of estimated smoking exposure
+
 **Preparation Tools:** Power BI, Power Query Editor, M Language, Statistical Profiling, and IQR Method.
 
 ## POWER QUERY OVERVIEW
